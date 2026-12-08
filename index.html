@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AquaNexus | Aquatic Intelligence</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a class="brand" href="#home">
+            <svg viewBox="0 0 48 48" width="38" height="38">
+                <path d="M24 3L45 24L24 45L3 24Z"
+                      fill="none" stroke="currentColor"
+                      stroke-width="2" />
+                <path d="M10 26Q17 14 24 24T38 22"
+                      fill="none" stroke="currentColor"
+                      stroke-width="3" />
+            </svg>
+            AQUA<span>NEXUS</span>
+        </a>
+
+        <nav id="nav">
+            <a href="#home">Home</a>
+            <a href="#vision">Vision</a>
+            <a href="#health">Health</a>
+            <a href="#sense">Sense</a>
+            <a href="#fusion">Fusion</a>
+            <a href="#reports">Passport</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button id="themeToggle" class="icon-btn"
+                    aria-label="Change theme">
+                ☼
+            </button>
+
+            <button id="fullscreenBtn" class="icon-btn"
+                    aria-label="Fullscreen">
+                ⛶
+            </button>
+
+            <button id="menuToggle" class="icon-btn"
+                    aria-label="Menu">
+                ☰
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section id="home" class="hero">
+
+            <div class="hero-image"></div>
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    INTELLIGENT AQUACULTURE / SDG 14
+                </span>
+
+                <h1>Beyond<br>the <em>surface.</em></h1>
+
+                <p>
+                    Artificial intelligence meets aquatic health.
+                    A connected platform for fish welfare screening,
+                    environmental monitoring and sustainable aquaculture.
+                </p>
+
+                <div class="actions">
+                    <a href="#vision" class="btn primary">
+                        Launch AquaNexus ↗
+                    </a>
+
+                    <a href="#about" class="btn outline">
+                        Explore our mission
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="engine-panel">
+                <span id="engineDot" class="live-dot"></span>
+
+                <div>
+                    <small>AQUAVISION ENGINE</small>
+                    <strong id="engineStatus">Connecting...</strong>
+                </div>
+            </div>
+
+            <div class="hero-bottom">
+                <span>AI · ENVIRONMENT · SUSTAINABILITY</span>
+                <a href="#overview">SCROLL TO EXPLORE ↓</a>
+            </div>
+
+        </section>
+
+        <!-- PLATFORM OVERVIEW -->
+
+        <section id="overview" class="section">
+
+            <div class="section-heading">
+                <span class="eyebrow">01 / PLATFORM OVERVIEW</span>
+                <h2>One connected intelligence platform.</h2>
+                <p>
+                    Visual screening, environmental assessment
+                    and integrated decision support.
+                </p>
+            </div>
+
+            <div class="stats-grid">
+
+                <article class="stat-card">
+                    <span>TRAINED AI MODELS</span>
+                    <strong id="modelCount">—</strong>
+                    <p>Integrated computer vision</p>
+                </article>
+
+                <article class="stat-card">
+                    <span>ANALYSIS MODES</span>
+                    <strong>06</strong>
+                    <p>Specialised screening workflows</p>
+                </article>
+
+                <article class="stat-card">
+                    <span>WATER PARAMETERS</span>
+                    <strong>07</strong>
+                    <p>Environmental reference checks</p>
+                </article>
+
+                <article class="stat-card">
+                    <span>PROCESSING</span>
+                    <strong id="deviceStatus">—</strong>
+                    <p>Local inference engine</p>
+                </article>
+
+            </div>
+
+            <div class="feature-grid">
+
+                <a href="#vision" class="feature-card">
+                    <span class="feature-number">01</span>
+                    <h3>AquaVision</h3>
+                    <p>
+                        AI-powered fish detection,
+                        classification and segmentation.
+                    </p>
+                    <span class="feature-link">Explore ↗</span>
+                </a>
+
+                <a href="#sense" class="feature-card">
+                    <span class="feature-number">02</span>
+                    <h3>AquaSense</h3>
+                    <p>
+                        Interactive environmental monitoring
+                        and water-quality simulation.
+                    </p>
+                    <span class="feature-link">Explore ↗</span>
+                </a>
+
+                <a href="#fusion" class="feature-card">
+                    <span class="feature-number">03</span>
+                    <h3>AquaFusion</h3>
+                    <p>
+                        Combine visual observations with
+                        environmental reference checks.
+                    </p>
+                    <span class="feature-link">Explore ↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- AQUAVISION -->
+
+        <section id="vision" class="section">
+
+            <div class="section-heading">
+                <span class="eyebrow">02 / COMPUTER VISION</span>
+                <h2>AquaVision<span class="accent">.</span></h2>
+                <p>
+                    Upload aquatic imagery and select a specialised
+                    AI model for visual screening.
+                </p>
+            </div>
+
+            <div class="panel">
+
+                <div class="panel-header">
+                    <div>
+                        <h3>Analysis configuration</h3>
+                        <p>Select the appropriate analysis mode.</p>
+                    </div>
+
+                    <span class="tag">AQUAVISION V4</span>
+                </div>
+
+                <div class="mode-grid">
+
+                    <label class="mode-card">
+                        <input type="radio" name="analysisMode"
+                               value="group" checked>
+                        <span class="mode-content">
+                            <strong>Growth screening</strong>
+                            <small>Normal and growth-stunted patterns</small>
+                        </span>
+                    </label>
+
+                    <label class="mode-card">
+                        <input type="radio" name="analysisMode"
+                               value="species">
+                        <span class="mode-content">
+                            <strong>Species detection</strong>
+                            <small>Salmonid and saithe detection</small>
+                        </span>
+                    </label>
+
+                    <label class="mode-card">
+                        <input type="radio" name="analysisMode"
+                               value="inspection">
+                        <span class="mode-content">
+                            <strong>Physical inspection</strong>
+                            <small>Skin and scale-loss segmentation</small>
+                        </span>
+                    </label>
+
+                    <label class="mode-card">
+                        <input type="radio" name="analysisMode"
+                               value="disease">
+                        <span class="mode-content">
+                            <strong>Disease screening</strong>
+                            <small>Experimental freshwater classifier</small>
+                        </span>
+                    </label>
+
+                    <label class="mode-card">
+                        <input type="radio" name="analysisMode"
+                               value="lice">
+                        <span class="mode-content">
+                            <strong>Sea lice screening</strong>
+                            <small>Positive and negative image patterns</small>
+                        </span>
+                    </label>
+
+                    <label class="mode-card">
+                        <input type="radio" name="analysisMode"
+                               value="combined">
+                        <span class="mode-content">
+                            <strong>Combined analysis</strong>
+                            <small>Multi-model experimental screening</small>
+                        </span>
+                    </label>
+
+                </div>
+
+                <div id="modeDescription" class="notice"></div>
+
+                <div id="uploadZone" class="upload-zone"
+                     tabindex="0" role="button"
+                     aria-label="Choose image or video">
+
+                    <input id="mediaInput" type="file"
+                           accept="image/*,video/*" hidden>
+
+                    <div class="upload-icon">↑</div>
+
+                    <h3>Drop your image or video here</h3>
+
+                    <p>or click to browse your files</p>
+
+                    <small>Maximum upload size: 100 MB</small>
+
+                    <strong id="fileName">No file selected</strong>
+
+                </div>
+
+                <div class="preview-grid">
+
+                    <div class="preview-card">
+
+                        <div class="preview-header">
+                            <span>ORIGINAL MEDIA</span>
+
+                            <button class="text-btn"
+                                    data-expand="originalPreview">
+                                Expand ↗
+                            </button>
+                        </div>
+
+                        <div id="originalPreview" class="media-preview">
+                            <span class="placeholder">
+                                Original media will appear here
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <div class="preview-card">
+
+                        <div class="preview-header">
+                            <span>AI PROCESSED MEDIA</span>
+
+                            <button class="text-btn"
+                                    data-expand="processedPreview">
+                                Expand ↗
+                            </button>
+                        </div>
+
+                        <div id="processedPreview" class="media-preview">
+                            <span class="placeholder">
+                                Awaiting AI analysis
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="actions">
+
+                    <button id="analyseMediaBtn" class="btn primary">
+                        Run AI analysis ↗
+                    </button>
+
+                    <a id="downloadMedia" class="btn outline disabled"
+                       download>
+                        Download media ↓
+                    </a>
+
+                    <button id="clearMediaBtn" class="btn outline">
+                        Clear
+                    </button>
+
+                </div>
+
+                <div class="progress-track">
+                    <div id="progressBar" class="progress-bar"></div>
+                </div>
+
+                <p id="mediaStatus" class="status-text" role="status">
+                    Ready for analysis.
+                </p>
+
+                <div id="detectionResults" class="result-grid"></div>
+
+            </div>
+
+        </section>
+
+        <!-- HEALTH -->
+
+        <section id="health" class="section">
+
+            <div class="section-heading">
+                <span class="eyebrow">03 / FISH WELFARE</span>
+                <h2>AquaHealth<span class="accent">.</span></h2>
+                <p>
+                    Review AI findings, physical observations
+                    and screening limitations.
+                </p>
+            </div>
+
+            <div class="two-grid">
+
+                <article class="panel">
+                    <span class="eyebrow">VISUAL ASSESSMENT</span>
+                    <h3 id="fishHealth">Not assessed</h3>
+                    <div id="fishHealthDetails" class="result-list">
+                        Run AquaVision to generate observations.
+                    </div>
+                </article>
+
+                <article class="panel">
+                    <span class="eyebrow">RECOMMENDED ACTIONS</span>
+                    <h3>Health insights</h3>
+                    <div id="healthRecommendations" class="result-list">
+                        No assessment available.
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="panel">
+
+                <div class="panel-header">
+                    <div>
+                        <h3>Disease screening reference</h3>
+                        <p>
+                            Training categories of the experimental
+                            freshwater fish classifier.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="disease-grid">
+
+                    <article class="disease-card">
+                        <small>BACTERIAL</small>
+                        <h3>Red disease</h3>
+                        <p>Redness and haemorrhagic visual patterns.</p>
+                    </article>
+
+                    <article class="disease-card">
+                        <small>BACTERIAL</small>
+                        <h3>Aeromoniasis</h3>
+                        <p>Potential ulcers and external lesions.</p>
+                    </article>
+
+                    <article class="disease-card">
+                        <small>BACTERIAL</small>
+                        <h3>Gill disease</h3>
+                        <p>Abnormal gill appearance.</p>
+                    </article>
+
+                    <article class="disease-card">
+                        <small>WATER MOULD</small>
+                        <h3>Saprolegniasis</h3>
+                        <p>Cotton-like external growth patterns.</p>
+                    </article>
+
+                    <article class="disease-card">
+                        <small>PARASITIC</small>
+                        <h3>Parasitic diseases</h3>
+                        <p>External abnormalities associated with parasites.</p>
+                    </article>
+
+                    <article class="disease-card">
+                        <small>VIRAL DATASET CLASS</small>
+                        <h3>White tail disease</h3>
+                        <p>Dataset-specific classification category.</p>
+                    </article>
+
+                    <article class="disease-card">
+                        <small>PARASITE SCREENING</small>
+                        <h3>Sea lice</h3>
+                        <p>Positive or negative image-pattern classification.</p>
+                    </article>
+
+                    <article class="disease-card">
+                        <small>REFERENCE CLASS</small>
+                        <h3>Healthy fish</h3>
+                        <p>Training label, not proof of disease-free status.</p>
+                    </article>
+
+                </div>
+
+                <div class="notice warning">
+                    Disease categories are educational references and
+                    experimental model labels. The freshwater disease
+                    classifier has not been validated for Atlantic salmon.
+                    Sea lice classification does not establish parasite count.
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- AQUASENSE -->
+
+        <section id="sense" class="section">
+
+            <div class="section-heading">
+                <span class="eyebrow">04 / ENVIRONMENTAL INTELLIGENCE</span>
+                <h2>AquaSense<span class="accent">.</span></h2>
+                <p>
+                    Simulate water measurements and compare them
+                    against editable reference ranges.
+                </p>
+            </div>
+
+            <div class="notice">
+                MANUAL SIMULATION — No live sensors connected.
+                Reference ranges are illustrative and must be
+                adapted to species, life stage and farming conditions.
+            </div>
+
+            <div id="sensorGrid" class="sensor-grid"></div>
+
+            <div class="actions">
+                <button id="analyseWaterBtn" class="btn primary">
+                    Analyse water quality ↗
+                </button>
+
+                <button id="normalWaterBtn" class="btn outline">
+                    Normal scenario
+                </button>
+
+                <button id="stressWaterBtn" class="btn outline">
+                    Stress scenario
+                </button>
+
+                <button id="resetWaterBtn" class="btn outline">
+                    Reset
+                </button>
+            </div>
+
+            <div class="two-grid">
+
+                <article class="panel water-summary">
+
+                    <span class="eyebrow">REFERENCE COMPLIANCE</span>
+
+                    <div id="waterGauge" class="gauge">
+                        <div class="gauge-inner">
+                            <strong id="waterScore">—</strong>
+                            <small>COMPLIANCE</small>
+                        </div>
+                    </div>
+
+                    <h3 id="waterStatus">Not assessed</h3>
+
+                </article>
+
+                <article class="panel">
+
+                    <span class="eyebrow">ENVIRONMENTAL REVIEW</span>
+
+                    <h3>Parameter assessment</h3>
+
+                    <div id="waterChart" class="water-chart"></div>
+
+                    <div id="recommendations" class="result-list">
+                        Analyse the simulated measurements.
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- AQUAFUSION -->
+
+        <section id="fusion" class="section">
+
+            <div class="section-heading">
+                <span class="eyebrow">05 / INTEGRATED INTELLIGENCE</span>
+                <h2>AquaFusion<span class="accent">.</span></h2>
+                <p>
+                    Combine available visual findings and
+                    environmental observations.
+                </p>
+            </div>
+
+            <div class="panel fusion-panel">
+
+                <div class="fusion-grid">
+
+                    <div class="fusion-node">
+                        <small>AQUAVISION</small>
+                        <strong id="fusionVision">Not assessed</strong>
+                        <p>Visual screening</p>
+                    </div>
+
+                    <div class="fusion-symbol">+</div>
+
+                    <div class="fusion-node">
+                        <small>AQUASENSE</small>
+                        <strong id="fusionWater">Not assessed</strong>
+                        <p>Environmental compliance</p>
+                    </div>
+
+                    <div class="fusion-symbol">=</div>
+
+                    <div class="fusion-node fusion-output">
+                        <small>AQUAFUSION</small>
+                        <strong id="fusionStatus">Pending</strong>
+                        <p>Combined review</p>
+                    </div>
+
+                </div>
+
+                <button id="fusionBtn" class="btn primary">
+                    Generate integrated assessment ↗
+                </button>
+
+                <div id="fusionDetails" class="result-list">
+                    Complete visual and environmental assessments first.
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- REPORT -->
+
+        <section id="reports" class="section">
+
+            <div class="section-heading">
+                <span class="eyebrow">06 / DIGITAL HEALTH PASSPORT</span>
+                <h2>AquaPassport<span class="accent">.</span></h2>
+                <p>
+                    Generate a downloadable research assessment report.
+                </p>
+            </div>
+
+            <div class="two-grid">
+
+                <form id="reportForm" class="panel">
+
+                    <h3>Assessment information</h3>
+
+                    <label for="farmName">Farm name</label>
+                    <input id="farmName" type="text"
+                           placeholder="Enter farm name" required>
+
+                    <label for="tankId">Tank or cage ID</label>
+                    <input id="tankId" type="text"
+                           placeholder="Enter tank ID" required>
+
+                    <label for="operatorName">Operator</label>
+                    <input id="operatorName" type="text"
+                           placeholder="Enter operator name" required>
+
+                    <label for="reportNotes">Additional observations</label>
+                    <textarea id="reportNotes" rows="4"
+                              placeholder="Optional notes"></textarea>
+
+                    <button id="reportBtn" type="submit"
+                            class="btn primary">
+                        Generate PDF report ↓
+                    </button>
+
+                    <p id="reportStatus" class="status-text"></p>
+
+                </form>
+
+                <article class="panel">
+
+                    <span class="eyebrow">REPORT CONTENTS</span>
+
+                    <h3>Assessment passport</h3>
+
+                    <div class="report-item">01 — Farm information</div>
+                    <div class="report-item">02 — AI visual observations</div>
+                    <div class="report-item">03 — Physical screening findings</div>
+                    <div class="report-item">04 — Environmental assessment</div>
+                    <div class="report-item">05 — Integrated assessment</div>
+                    <div class="report-item">06 — Research limitations</div>
+
+                    <div class="notice">
+                        Reports support research and preliminary
+                        screening, not veterinary certification.
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="panel">
+
+                <div class="panel-header">
+                    <h3>Local assessment history</h3>
+                    <button id="clearHistoryBtn" class="btn outline">
+                        Clear history
+                    </button>
+                </div>
+
+                <div id="historyList" class="result-list">
+                    No saved assessments.
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT -->
+
+        <section id="about" class="section about-section">
+
+            <span class="eyebrow">OUR MISSION / SDG 14</span>
+
+            <h2>Intelligence for a<br>healthier ocean.</h2>
+
+            <p>
+                AquaNexus explores the use of artificial intelligence
+                and environmental monitoring to support sustainable
+                aquaculture, fish welfare and responsible management
+                of aquatic resources.
+            </p>
+
+            <div class="notice">
+                Research prototype. AI outputs require independent
+                validation and professional interpretation.
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <a href="#home" class="brand">AQUA<span>NEXUS</span></a>
+        <p>Intelligence beneath the surface.</p>
+        <small>SDG 14 — Life Below Water</small>
+    </footer>
+
+    <dialog id="mediaDialog">
+        <div class="dialog-header">
+            <h3>Media inspection</h3>
+            <button id="closeDialog" class="icon-btn">✕</button>
+        </div>
+        <div id="dialogMedia"></div>
+    </dialog>
+
+    <div id="toast" class="toast" role="status"></div>
+
+   <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/ort.min.js"></script>
+
+   <script src="https://cdn.jsdelivr.net/npm/jspdf@3.0.3/dist/jspdf.umd.min.js"></script>
+
+   <script src="./js/aqua_engine.js"></script>
+   <script src="./js/script.js"></script>
+   <script src="./js/browser_integration.js"></script>
+   <script src="./js/classification.js"></script>
+   <script src="./js/segmentation.js"></script>
+   <script src="./js/video_analysis.js"></script>
+   <script src="./js/pdf_report.js"></script>
+
+</body>
+</html>
